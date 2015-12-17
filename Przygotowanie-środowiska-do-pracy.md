@@ -14,11 +14,11 @@
 
 ### 3. Konfiguracja
 
->
-przed konfiguracją muszę założyć konto svn więc pisać do mnie @rekah4
 
-* Tworzymy w dowolnym miejscu folder o nazwie **TL**
+* Tworzymy w dowolnym miejscu folder o dowolnej nazwie
 * klikamy ppm na ten folder i wybieramy z menu **svn checkout**
+* podajemy ścieżkę https://github.com/marcin3412/lotek.git
+* jeżeli zostaniemy poproszeni o login i hasło podajemy te same co do logowania z github'em 
 * uruchamiamy program wamp
 * wchodzimy na strone http://localhost/phpmyadmin/
 * wchodzimy w użytkownicy
